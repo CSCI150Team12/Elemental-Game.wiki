@@ -1,0 +1,12 @@
+# Welcome to the Elemental-Game wiki!
+## Perspective
+* Isometric
+
+## Game Genre
+* Bullet Hell
+
+## Mechanics
+* Elemental Combination system
+* Collect elements from environment
+* Multiplayer
+* Fast paced
