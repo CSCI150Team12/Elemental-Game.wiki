@@ -1,4 +1,4 @@
-# Add network system
+# Network system
 * Player Syncronization
 * Spell Synchronization
 * Environment / Player / Spell Syncronization
