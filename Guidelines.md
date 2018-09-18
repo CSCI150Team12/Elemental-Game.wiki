@@ -3,13 +3,13 @@
 * Spell Synchronization
 * Environment / Player / Spell Syncronization
 * Host / Client
-# Begin element collection system
+# Element collection system
 * Collect from environment
 * Start with base 4
-# Begin stage design
+# Stage design
 * Blocky
 * Can be broken into voxel
-# Begin player controller
+# Player controller
 * WASD
 * Player looks at mouse location
 * Space Jump
@@ -17,11 +17,11 @@
 * Has Physics
 * Mouse scroll zooms
 * When player takes damage, they are more effected by spells
-# Begin elemental combination system
+# Elemental combination system
 * Queue for elements
 * Data structure for how spells are combined
 * Element Tiers for spell system
-# Begin spell system
+# Spell system
 * Spell Tiers determine spell effectiveness
 * Scalable
 * Contributes to knocking opponent off the stage
