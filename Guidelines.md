@@ -3,17 +3,24 @@
 * Spell Synchronization
 * Environment / Player / Spell Syncronization
 * Host / Client
-# Element collection system
-* Collect from environment
-* Start with base 4
+# Collection system
+* Falling items - increases with time
+* One at a time
+* Consumables
+* Modifiers
+* Special Spells
 # Stage design
+* Dynamic / Shifts
 * Blocky
-* Can be broken into voxel
+* Low Poly
+* Destructable
+* Verticality
 # Player controller
 * WASD
 * Player looks at mouse location
 * Space Jump
 * Input for spells
+* Input for collectable use
 * Has Physics
 * Mouse scroll zooms
 * When player takes damage, they are more effected by spells
@@ -23,6 +30,7 @@
 * Queue for elements
 * Data structure for how spells are combined
 * Element Tiers for spell system
+* Start with base 4
 # Spell system
 * Spell Tiers determine spell effectiveness
 * Scalable
