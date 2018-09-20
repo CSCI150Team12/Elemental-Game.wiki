@@ -25,4 +25,5 @@
 * Spell Tiers determine spell effectiveness
 * Scalable
 * Contributes to knocking opponent off the stage
-* Assumption: The spells will be a a result of two spells (each of which can be a combination of other spells)
+* Assumption: Every complexity 2 or higher spell, will be composed of 2 spells (each of which can be a combination of other spells) 
+* Assumption: 'Doubling' up on spells, will result in a modifier(ie stat increase), not a new spell
