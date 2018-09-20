@@ -17,6 +17,8 @@
 * Has Physics
 * Mouse scroll zooms
 * When player takes damage, they are more effected by spells
+* Double Jumps
+* Dashes
 # Elemental combination system
 * Queue for elements
 * Data structure for how spells are combined
