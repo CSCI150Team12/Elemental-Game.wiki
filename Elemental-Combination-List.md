@@ -1,6 +1,6 @@
 ## Complexity 1
 
-|               |          |
+| Reactants     | Product  |
 |---------------|----------|
 | Air + Fire    | Fireball |
 | Air + Water   | Ice      |
