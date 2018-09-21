@@ -1,4 +1,5 @@
 ## Complexity 1
+
 |---------------|----------|
 | Air + Fire    | Fireball |
 | Air + Water   | Ice      |
