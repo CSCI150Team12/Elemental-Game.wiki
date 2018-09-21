@@ -2,8 +2,7 @@
 
 [Perspective](#perspective)   
    
-<a name="perspective"/>
-## Perspective
+##<a name="perspective"/>Perspective
 * Isometric
 
 ## Game Genre
