@@ -9,7 +9,7 @@
 &nbsp;&nbsp; [2.5 Elemental Combination](#requirements-elemental-combination)  
 &nbsp;&nbsp; [2.6 Spells](#requirements-spells)  
 [3. Elemental Combinations](#elemental-combinations)  
-&nbsp;&nbsp; [3.1 Complexity 1](#elemental-combinations-complexity-1)  
+&nbsp;&nbsp; [3.1 Complexity 2](#elemental-combinations-complexity-1)  
 [4. Tools](#tools)  
    
 ## <a name="description"/>1. Description
@@ -68,14 +68,42 @@
 ## <a name="elemental-combinations"/>3. Elemental Combinations
 ### <a name="elemental-combinations-complexity-1"/>3.1 Complexity 1
 
-| Reactants     | Product  |
-|---------------|----------|
-| Air + Fire    | Fireball |
-| Air + Water   | Ice      |
-| Air + Earth   | Dust     |
-| Fire + Water  | Steam    |
-| Fire + Earth  | Magma    |
-| Water + Earth | Mud      |
+| Reactants| Product |
+|----------|---------|
+| Air + Fire | Fireball |
+| Air + Water | Ice |
+| Air + Earth | Dust |
+| Fire + Water | Steam |
+| Fire + Earth | Magma |
+| Water + Earth | Mud |
 
+### <a name="elemental-combinations-complexity-2"/>3.2 Complexity 2
+
+| Reactants | Product |
+|-----------|---------|
+| Air + Fireball | Fireball |
+| Air + Ice | Hail |
+| Air + Dust | Dust Storm |
+| Air + Steam | Fog |
+| Air + Magma | Stone |
+| Air + Mud | Muddy Air |
+| Fire + Fireball | Fireball |
+| Fire + Ice | Water |
+| Fire + Dust | Ash |
+| Fire + Steam | Air |
+| Fire + Magma | Magma |
+| Fire + Mud | Brick |
+| Water + Fireball | Steam ball |
+| Water + Ice | Glacier |
+| Water + Dust | Mud |
+| Water + Steam | Cloud |
+| Water + Magma | Obsidian |
+| Water + Mud | Mud |
+| Earth + Fireball | Lava Ball |
+| Earth + Ice | Tundra |
+| Earth + Dust | Desert |
+| Earth + Steam | Gypster |
+| Earth + Magma | Volcano |
+| Earth + Mud | Swamp |
 ## <a name="tools"/>4. Tools
 * [Unity](https://unity3d.com/)
