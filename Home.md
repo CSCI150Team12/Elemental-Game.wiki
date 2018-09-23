@@ -9,7 +9,8 @@
 &nbsp;&nbsp; [2.5 Elemental Combination](#requirements-elemental-combination)  
 &nbsp;&nbsp; [2.6 Spells](#requirements-spells)  
 [3. Elemental Combinations](#elemental-combinations)  
-&nbsp;&nbsp; [3.1 Complexity 2](#elemental-combinations-complexity-1)  
+&nbsp;&nbsp; [3.1 Complexity 2](#elemental-combinations-complexity-2)  
+&nbsp;&nbsp; [3.2 Complexity 3](#elemental-combinations-complexity-3)  
 [4. Tools](#tools)  
    
 ## <a name="description"/>1. Description
@@ -66,7 +67,7 @@
 * Assumption: Every complexity 2 or higher spell, will be composed of 2 spells (each of which can be a combination of other spells, including other complexity 2 or higher spells) 
 * Assumption: 'Doubling' up on spells, will result in a modifier(ie. stat increase), not a new spell
 ## <a name="elemental-combinations"/>3. Elemental Combinations
-### <a name="elemental-combinations-complexity-1"/>3.1 Complexity 1
+### <a name="elemental-combinations-complexity-2"/>3.1 Complexity 2
 
 | Reactants| Product |
 |----------|---------|
@@ -77,7 +78,7 @@
 | Fire + Earth | Magma |
 | Water + Earth | Mud |
 
-### <a name="elemental-combinations-complexity-2"/>3.2 Complexity 2
+### <a name="elemental-combinations-complexity-3"/>3.2 Complexity 3
 
 | Reactants | Product |
 |-----------|---------|
