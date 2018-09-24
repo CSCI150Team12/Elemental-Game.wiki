@@ -71,10 +71,10 @@
 
 | Reactants| Product |
 |----------|---------|
-| Air + Fire | Fireball |
-| Air + Water | Ice |
+| Air + Fire | Fireball; Lightning |
+| Air + Water | Ice; Cloud |
 | Air + Earth | Dust |
-| Fire + Water | Steam |
+| Fire + Water | Steam; Vapor |
 | Fire + Earth | Magma |
 | Water + Earth | Mud |
 
@@ -83,11 +83,11 @@
 | Reactants | Product |
 |-----------|---------|
 | Air + Fireball | Fireball |
-| Air + Ice | Hail |
+| Air + Ice | Hail; Snow |
 | Air + Dust | Dust Storm |
-| Air + Steam | Fog |
-| Air + Magma | Stone |
-| Air + Mud | Muddy Air |
+| Air + Steam | Fog; Cloud |
+| Air + Magma | Stone; Obsidian |
+| Air + Mud | Muddy Air  |
 | Fire + Fireball | Fireball |
 | Fire + Ice | Water |
 | Fire + Dust | Ash |
