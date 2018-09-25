@@ -29,13 +29,13 @@
 ### <a name="description-combination"/>2.1 Combination
 ### <a name="description-gameplay"/>2.2 Gameplay
 
-### Perspective
+**Perspective**
 * Isometric
 
-### Game Genre
+**Game Genre**
 * Bullet Hell
 
-### Mechanics
+**Mechanics**
 * Elemental Combination system
 * Collect elements from environment
 * Multiplayer
