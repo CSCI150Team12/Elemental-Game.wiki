@@ -27,9 +27,7 @@
 ## <a name="description"/>2. Description
 
 ### <a name="description-combination"/>2.1 Combination
-### <a name="description-gameplay"/>2.2 Combination
-### <a name="description-visual"/>2.3 Visual
-### <a name="description-network"/>2.4 Network
+### <a name="description-gameplay"/>2.2 Gameplay
 
 ### Perspective
 * Isometric
@@ -42,6 +40,9 @@
 * Collect elements from environment
 * Multiplayer
 * Fast paced
+
+### <a name="description-visual"/>2.3 Visual
+### <a name="description-network"/>2.4 Network
 
 ## <a name="requirements"/>3. Requirements
 ### <a name="requirements-network"/>3.1 Network
