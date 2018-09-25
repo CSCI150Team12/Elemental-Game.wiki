@@ -1,19 +1,26 @@
 # Welcome to the Elemental-Game wiki!
 
-[1. Description](#description)<br />
-[2. Requirements](#requirements)<br />
-&nbsp;&nbsp; [2.1 Network](#requirements-network)<br />
-&nbsp;&nbsp; [2.2 Collection](#requirements-collection)<br />
-&nbsp;&nbsp; [2.3 Stage Design](#requirements-stage-design)<br />
-&nbsp;&nbsp; [2.4 Player](#requirements-player)<br />
-&nbsp;&nbsp; [2.5 Elemental Combination](#requirements-elemental-combination)<br />
-&nbsp;&nbsp; [2.6 Spells](#requirements-spells)<br />
-[3. Elemental Combinations](#elemental-combinations)<br />
-&nbsp;&nbsp; [3.1 Complexity 2](#elemental-combinations-complexity-2)<br />
-&nbsp;&nbsp; [3.2 Complexity 3](#elemental-combinations-complexity-3)<br />
-[4. Tools](#tools)<br />
+[1. Intro](#intro)<br />
+&nbsp;&nbsp; [1.1 Purpose](#intro-purpose)<br />
+&nbsp;&nbsp; [1.2 Overview](#intro-overview)<br />
+[2. Description](#description)<br />
+[3. Requirements](#requirements)<br />
+&nbsp;&nbsp; [3.1 Network](#requirements-network)<br />
+&nbsp;&nbsp; [3.2 Collection](#requirements-collection)<br />
+&nbsp;&nbsp; [3.3 Stage Design](#requirements-stage-design)<br />
+&nbsp;&nbsp; [3.4 Player](#requirements-player)<br />
+&nbsp;&nbsp; [3.5 Elemental Combination](#requirements-elemental-combination)<br />
+&nbsp;&nbsp; [3.6 Spells](#requirements-spells)<br />
+[4. Elemental Combinations](#elemental-combinations)<br />
+&nbsp;&nbsp; [4.1 Complexity 2](#elemental-combinations-complexity-2)<br />
+&nbsp;&nbsp; [4.2 Complexity 3](#elemental-combinations-complexity-3)<br />
+[5. Tools](#tools)<br />
+
+## <a name="intro"/>1. Intro
+### <a name="intro-purpose"/>1.1 Purpose
+### <a name="intro-overview"/>1.1 Overview
    
-## <a name="description"/>1. Description
+## <a name="description"/>2. Description
 ### Perspective
 * Isometric
 
@@ -26,25 +33,25 @@
 * Multiplayer
 * Fast paced
 
-## <a name="requirements"/>2. Requirements
-### <a name="requirements-network"/>2.1 Network
+## <a name="requirements"/>3. Requirements
+### <a name="requirements-network"/>3.1 Network
 * Player Synchronization
 * Spell Synchronization
 * Environment / Player / Spell Synchronization
 * Host / Client
-### <a name="requirements-collection"/>2.2 Collection
+### <a name="requirements-collection"/>3.2 Collection
 * Falling items - increases with time
 * One at a time
 * Consumables
 * Modifiers
 * Special Spells
-### <a name="requirements-stage-design"/>2.3 Stage Design
+### <a name="requirements-stage-design"/>3.3 Stage Design
 * Dynamic / Shifts
 * Blocky
 * Low Poly
 * Destructible
 * Verticality
-### <a name="requirements-player"/>2.4 Player
+### <a name="requirements-player"/>3.4 Player
 * WASD
 * Player looks at mouse location
 * Space Jump
@@ -55,19 +62,19 @@
 * When player takes damage, they are more effected by spells
 * Double Jumps
 * Dashes
-### <a name="requirements-elemental-combination"/>2.5 Elemental Combination
+### <a name="requirements-elemental-combination"/>3.5 Elemental Combination
 * Queue for elements
 * Data structure for how spells are combined
 * Element Tiers for spell system
 * Start with base 4
-### <a name="requirements-spells"/>2.6 Spells
+### <a name="requirements-spells"/>3.6 Spells
 * Spell Tiers determine spell effectiveness
 * Scalable
 * Contributes to knocking opponent off the stage
 * Assumption: Every complexity 2 or higher spell, will be composed of 2 spells (each of which can be a combination of other spells, including other complexity 2 or higher spells) 
 * Assumption: 'Doubling' up on spells, will result in a modifier(ie. stat increase), not a new spell
 
-## <a name="elemental-combinations"/>3. Elemental Combinations
+## <a name="elemental-combinations"/>4. Elemental Combinations
 ### <a name="elemental-combinations-complexity-2"/>3.1 Complexity 2
 
 | Reactants| Product |
@@ -79,7 +86,7 @@
 | Fire + Earth | Magma |
 | Water + Earth | Mud |
 
-### <a name="elemental-combinations-complexity-3"/>3.2 Complexity 3
+### <a name="elemental-combinations-complexity-3"/>4.2 Complexity 3
 
 | Reactants | Product |
 |-----------|---------|
@@ -108,5 +115,5 @@
 | Earth + Magma | Volcano |
 | Earth + Mud | Swamp |
 
-## <a name="tools"/>4. Tools
+## <a name="tools"/>5. Tools
 * [Unity](https://unity3d.com/)
