@@ -4,10 +4,10 @@
 &nbsp;&nbsp; [1.1 Purpose](#intro-purpose)<br />
 &nbsp;&nbsp; [1.2 Overview](#intro-overview)<br />
 [2. Description](#description)<br />
-### <a name="description-combination"/>2.1 Combination
-### <a name="description-gameplay"/>2.2 Combination
-### <a name="description-visual"/>2.3 Visual
-### <a name="description-network"/>2.4 Network
+&nbsp;&nbsp; [2.1 Combination](#intro-combination)<br />
+&nbsp;&nbsp; [2.2 Gameplay](#intro-gameplay)<br />
+&nbsp;&nbsp; [2.3 Visual](#intro-visual)<br />
+&nbsp;&nbsp; [2.4 Network](#intro-network)<br />
 [3. Requirements](#requirements)<br />
 &nbsp;&nbsp; [3.1 Network](#requirements-network)<br />
 &nbsp;&nbsp; [3.2 Collection](#requirements-collection)<br />
@@ -25,6 +25,12 @@
 ### <a name="intro-overview"/>1.2 Overview
    
 ## <a name="description"/>2. Description
+
+### <a name="description-combination"/>2.1 Combination
+### <a name="description-gameplay"/>2.2 Combination
+### <a name="description-visual"/>2.3 Visual
+### <a name="description-network"/>2.4 Network
+
 ### Perspective
 * Isometric
 
