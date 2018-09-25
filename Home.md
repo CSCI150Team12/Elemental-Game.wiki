@@ -45,10 +45,8 @@
 
 ## <a name="requirements"/>3. Requirements
 ### <a name="requirements-network"/>3.1 Network
-* Player Synchronization
-* Spell Synchronization
-* Environment / Player / Spell Synchronization
-* Host / Client
+The players, spells, and collectibles must be synchronized across the clients and server. Each user should see the same thing on their screen. There must be server hosting the game.
+
 ### <a name="requirements-collection"/>3.2 Collection
 * Falling items - increases with time
 * One at a time
