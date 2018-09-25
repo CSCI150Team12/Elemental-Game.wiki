@@ -49,8 +49,7 @@
 The players, spells, and collectibles must be synchronized across the clients and server. Each user should see the same thing on their screen. There must be server hosting the game.
 
 ### <a name="requirements-collection"/>3.2 Collection
-* Falling items - increases with time
-* One at a time
+The collectibles will fall from the sky. The rate of collectibles falling will increase with time. The user will only have one collectible at a time. The types of collectibles are the following:
 * Consumables
 * Modifiers
 * Special Spells
