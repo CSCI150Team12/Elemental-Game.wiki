@@ -18,6 +18,7 @@
 [4. Elemental Combinations](#elemental-combinations)<br />
 &nbsp;&nbsp; [4.1 Complexity 2](#elemental-combinations-complexity-2)<br />
 &nbsp;&nbsp; [4.2 Complexity 3](#elemental-combinations-complexity-3)<br />
+&nbsp;&nbsp; [4.3 Specials](#elemental-combinations-specials)<br />
 [5. Tools](#tools)<br />
 
 ## <a name="intro"/>1. Intro
@@ -122,6 +123,18 @@ The collectibles will fall from the sky. The rate of collectibles falling will i
 | Earth + Steam | Gypster |
 | Earth + Magma | Volcano |
 | Earth + Mud | Swamp |
+
+### <a name="elemental-combinations-specials"/>4.3 Specials
+
+* Dark
+* Light
+* Death
+* Life
+* Aether
+* Black Hole
+* Tesseract
+* Invisible
+* Worm Hole
 
 ## <a name="tools"/>5. Tools
 * [Unity](https://unity3d.com/)
