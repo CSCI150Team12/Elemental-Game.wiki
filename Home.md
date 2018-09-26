@@ -124,8 +124,8 @@ The collectibles will fall from the sky. The rate of collectibles falling will i
 | Earth + Magma | Volcano |
 | Earth + Mud | Swamp |
 
-### <a name="elemental-combinations-specials"/>4.3 Specials
-
+### <a name="elemental-combinations-specials"/>4.3 Special Items
+Special Items will randomly spawn in the arena during the battle, which can be classified into two subcategories, special elements and modifiers.  The special elements may be combined with other elements to create new-fresh spells, or used by themselves. While Modifiers will affect the users stats directly, which may be applied upon pickup or used at a strategic time. Below is a list of some of the special items that may be introduced into the game.  
 * Dark
 * Light
 * Death
