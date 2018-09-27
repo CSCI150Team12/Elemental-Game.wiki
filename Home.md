@@ -19,7 +19,8 @@
 &nbsp;&nbsp; [4.1 Complexity 2](#elemental-combinations-complexity-2)<br />
 &nbsp;&nbsp; [4.2 Complexity 3](#elemental-combinations-complexity-3)<br />
 &nbsp;&nbsp; [4.3 Specials](#elemental-combinations-specials)<br />
-[5. Tools](#tools)<br />
+[5. Diagrams](#diagrams)<br />
+[6. Tools](#tools)<br />
 
 ## <a name="intro"/>1. Intro
 ### <a name="intro-purpose"/>1.1 Purpose
@@ -144,6 +145,9 @@ Special Items will randomly spawn in the arena during the battle, which can be c
 * Tesseract
 * Invisible
 * Worm Hole
+
+## <a name="diagrams"/>5. Diagrams
+
 
 ## <a name="tools"/>5. Tools
 * [Unity](https://unity3d.com/)
