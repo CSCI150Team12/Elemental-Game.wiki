@@ -55,7 +55,9 @@ To create new twists to the game, special items drop down from the sky which are
 
 ### <a name="description-AV"/>2.3 Audio and Visuals
 
-The game will have complete audio including music. Each spell cast will have a unique sound effect associated with it that will play when cast. When a player character is hit, there will be an audio cue heard as well. The game will have original music written for it as well. Music will play throughout matches. Volume levels will be able to be controlled for both sound effects and music from options menu or turned off altogether.
+The game will have complete audio including music. Each spell cast will have a unique sound effect associated with it that will play when cast. When a player character is hit, there will also be an audio cue heard. The game will have original music written for it as well. Music will play throughout matches. Volume levels will be able to be controlled for both sound effects and music from options menu or turned off altogether.
+
+The user interface will consist of simple menus with buttons and sliders for hosting, joining a match, or changing various settings such as volume. In game, the user interface will consist of a simple heads-up display that shows the player's remaining health and the queue of elements/spells available to the player. Control of the player character will be done though a combination of keyboard and mouse. The player character will face the direction the mouse is moved and will move forward when the W key is pressed, backwards when the S key is pressed, left when the A key is pressed, and right when the D key is pressed. Player character will jump when the space key is pressed and double jump when space key is pressed twice in succession. Player character will also sprint when the left shift key is pressed and dodge when the C key is pressed. Spells will be cast when the left mouse button is pressed.
 
 The players will be humans with wizard hats and robes. It will be rigged and animated as the player moves. They will be holding a staff or wand to cast the spells.
 
