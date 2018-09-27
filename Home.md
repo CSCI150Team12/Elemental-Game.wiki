@@ -106,10 +106,10 @@ The spell system involves the combinations of up to three unique elements/spells
 
 | Reactants| Product |
 |----------|---------|
-| Air + Fire | Fireball; Lightning |
-| Air + Water | Ice; Cloud |
+| Air + Fire | Fireball |
+| Air + Water | Ice |
 | Air + Earth | Dust |
-| Fire + Water | Steam; Vapor |
+| Fire + Water | Steam |
 | Fire + Earth | Magma |
 | Water + Earth | Mud |
 
@@ -117,9 +117,9 @@ The spell system involves the combinations of up to three unique elements/spells
 
 | Reactants | Product |
 |-----------|---------|
-| Air + Fireball | Fireball |
-| Air + Ice | Hail; Snow |
-| Air + Dust | Dust Storm |
+| Air + Fireball | 2 Fireballs |
+| Air + Ice | Snow |
+| Air + Dust | Tornado |
 | Air + Steam | Fog; Cloud |
 | Air + Magma | Stone; Obsidian |
 | Air + Mud | Muddy Air  |
