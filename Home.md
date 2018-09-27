@@ -51,6 +51,8 @@ The spell system involves the combinations of up to three unique elements/spells
 
 Each player will combine elements to create spells. They will cast the spells against each other to push them off the stage.
 
+To create new twists to the game, special items drop down from the sky which are available to any player to pick up. These items may be new elements that can be individually or combined with the base elements to create new spells, or modifiers that affect the players stats directly.
+
 ### <a name="description-AV"/>2.3 Audio and Visuals
 
 The game will have complete audio including music. Each spell cast will have a unique sound effect associated with it that will play when cast. When a player character is hit, there will be an audio cue heard as well. The game will have original music written for it as well. Music will play throughout matches. Volume levels will be able to be controlled for both sound effects and music from options menu or turned off altogether.
