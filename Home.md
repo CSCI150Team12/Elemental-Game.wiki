@@ -84,10 +84,10 @@ The collectibles will fall from the sky. The rate of collectibles falling will i
 ### <a name="requirements-elemental-combination"/>3.5 Elemental Combination
 * Queue for elements
 * Data structure for how spells are combined
-* Element Tiers for spell system
+* Element Tiers for spell system (now called complexity)
 * Start with base 4
 ### <a name="requirements-spells"/>3.6 Spells
-* Spell Tiers determine spell effectiveness
+* Spell Tiers determine spell effectiveness(now called complexity)
 * Scalable
 * Contributes to knocking opponent off the stage
 * Assumption: Every complexity 2 or higher spell, will be composed of 2 spells (each of which can be a combination of other spells, including other complexity 2 or higher spells) 
