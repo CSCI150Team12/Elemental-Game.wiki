@@ -45,6 +45,8 @@ The sixth chapter details the tools used to build the game, from sounds to visua
 ## <a name="description"/>2. Description
 
 ### <a name="description-combination"/>2.1 Combination
+The spell system involves the combinations of up to three unique elements/spells and one optional collectible item. The three element(s) combination will combine two elements at a time, this will create a spell which will be available for one element combination.If the two elements are the same, a modifier will be applied to the current element and it will be available to be combined with other elements.
+
 ### <a name="description-gameplay"/>2.2 Gameplay
 
 Each player will combine elements to create spells. They will cast the spells against each other to push them off the stage.
