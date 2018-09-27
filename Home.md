@@ -60,6 +60,8 @@ The fifth chapter provides the tools used to create the game.
 
 The game will have complete audio including music. Each spell cast will have a unique sound effect associated with it that will play when cast. When a player character is hit, there will be an audio cue heard as well. The game will have original music written for it as well. Music will play throughout matches. Volume levels will be able to be controlled for both sound effects and music from options menu or turned off altogether.
 
+The players will be humans with wizard hats and robes. It will be rigged and animated as the player moves. They will be holding a staff or wand to cast the spells.
+
 ### <a name="description-network"/>2.4 Network
 
 ## <a name="requirements"/>3. Requirements
