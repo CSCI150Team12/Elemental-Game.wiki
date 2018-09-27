@@ -23,6 +23,9 @@
 
 ## <a name="intro"/>1. Intro
 ### <a name="intro-purpose"/>1.1 Purpose
+The purpose of this PC game is to create a battle arena, where players can creativly defeat their opponent by experimenting with the combination of elements.  The following wiki serves as a detailed blueprint for the development of this software.  
+The Elemental PC game was envisioned and designed to allow the user to explore the possibilites that can come from the numerous spells, created from many different possible combinations of just a few elements.  Using these newly created spells, the user must defeat the opponent who shares the same goal.  The arena shrinks as it deteriorates over time, and new twists are continuously added with the spawn of random elements and power ups.
+
 ### <a name="intro-overview"/>1.2 Overview
 
 The remainder of this document includes 4 chapters. The second chapter explains the functionality of the 
