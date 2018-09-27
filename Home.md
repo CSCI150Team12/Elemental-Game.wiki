@@ -6,7 +6,7 @@
 [2. Description](#description)<br />
 &nbsp;&nbsp; [2.1 Combination](#description-combination)<br />
 &nbsp;&nbsp; [2.2 Gameplay](#description-gameplay)<br />
-&nbsp;&nbsp; [2.3 Visual](#description-visual)<br />
+&nbsp;&nbsp; [2.3 Audio and Visuals](#description-AV)<br />
 &nbsp;&nbsp; [2.4 Network](#description-network)<br />
 [3. Requirements](#requirements)<br />
 &nbsp;&nbsp; [3.1 Network](#requirements-network)<br />
@@ -51,7 +51,7 @@ The fifth chapter provides the tools used to create the game.
 * Multiplayer
 * Fast paced
 
-### <a name="description-visual"/>2.3 Visual
+### <a name="description-AV"/>2.3 Audio and Visuals
 ### <a name="description-network"/>2.4 Network
 
 ## <a name="requirements"/>3. Requirements
