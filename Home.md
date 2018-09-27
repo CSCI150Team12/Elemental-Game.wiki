@@ -31,14 +31,16 @@ The Elemental PC game was envisioned and designed to allow the user to explore t
 
 ### <a name="intro-overview"/>1.2 Overview
 
-The remainder of this document includes 4 chapters. The second chapter explains the functionality of the 
+The remainder of this document includes 5 chapters. The second chapter explains the functionality of the 
 game. This includes the perspective of the game, the genre, the mechanics, visuals, and network.
 
 The third chapter provides the requirements specification and detailed descriptions of those specifications.
 
 The fourth chapter provides the different combinations available to the player depending on the complexity of the spells. This chapter also explains specialty items that are available to the player and what they are.
 
-The fifth chapter provides the tools used to create the game.
+The fifth chapter provides diagrams that detail the menu and UI systems for the game.
+
+The sixth chapter details the tools used to build the game, from sounds to visuals to scripting.
 
 ## <a name="description"/>2. Description
 
@@ -159,3 +161,4 @@ Special Items will randomly spawn in the arena during the battle, which can be c
 * [FL Studio](https://www.image-line.com/flstudio/)
 * [Komplete](https://www.native-instruments.com/en/products/komplete/)
 * [Blender](https://www.blender.org/)
+* [Visual Studios](https://visualstudio.microsoft.com/vs/)
