@@ -44,17 +44,7 @@ The fifth chapter provides the tools used to create the game.
 ### <a name="description-combination"/>2.1 Combination
 ### <a name="description-gameplay"/>2.2 Gameplay
 
-**Perspective**
-* Isometric
-
-**Game Genre**
-* Bullet Hell
-
-**Mechanics**
-* Elemental Combination system
-* Collect elements from environment
-* Multiplayer
-* Fast paced
+Each player will combine elements to create spells. They will cast the spells against each other to push them off the stage.
 
 ### <a name="description-AV"/>2.3 Audio and Visuals
 
