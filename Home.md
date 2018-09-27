@@ -147,7 +147,12 @@ Special Items will randomly spawn in the arena during the battle, which can be c
 * Worm Hole
 
 ## <a name="diagrams"/>5. Diagrams
-
+![Main Menu](https://imgur.com/nsmS3bN)
+![Host Screen](https://imgur.com/KkfM51C)
+![Join Screen](https://imgur.com/f8WLv5b)
+![Options](https://imgur.com/XwJ44kz)
+![Pause Menu](https://imgur.com/OqtANo3)
+![Spell Queue](https://imgur.com/PkhAHWc)
 
 ## <a name="tools"/>6. Tools
 * [Unity](https://unity3d.com/)
