@@ -138,3 +138,5 @@ Special Items will randomly spawn in the arena during the battle, which can be c
 
 ## <a name="tools"/>5. Tools
 * [Unity](https://unity3d.com/)
+* [FL Studio](https://www.image-line.com/flstudio/)
+* [Komplete](https://www.native-instruments.com/en/products/komplete/)
