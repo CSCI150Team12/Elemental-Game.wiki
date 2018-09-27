@@ -120,14 +120,14 @@ The spell system involves the combinations of up to three unique elements/spells
 | Air + Fireball | 2 Fireballs |
 | Air + Ice | Snow |
 | Air + Dust | Tornado |
-| Air + Steam | Fog; Cloud |
-| Air + Magma | Stone; Obsidian |
-| Air + Mud | Muddy Air  |
-| Fire + Fireball | Fireball |
+| Air + Steam | Fog |
+| Air + Magma | Stone|
+| Air + Mud | Dirt |
+| Fire + Fireball | Bigger Fireball |
 | Fire + Ice | Water |
 | Fire + Dust | Ash |
 | Fire + Steam | Air |
-| Fire + Magma | Magma |
+| Fire + Magma | Plasma |
 | Fire + Mud | Brick |
 | Water + Fireball | Steam ball |
 | Water + Ice | Glacier |
@@ -138,7 +138,7 @@ The spell system involves the combinations of up to three unique elements/spells
 | Earth + Fireball | Lava Ball |
 | Earth + Ice | Tundra |
 | Earth + Dust | Desert |
-| Earth + Steam | Gypster |
+| Earth + Steam | Geyser |
 | Earth + Magma | Volcano |
 | Earth + Mud | Swamp |
 
