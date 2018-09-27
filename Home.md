@@ -87,8 +87,7 @@ The collectibles will fall from the sky. The rate of collectibles falling will i
 * Element Tiers for spell system (now called complexity)
 * Start with base 4
 ### <a name="requirements-spells"/>3.6 Spells
-* Spell Tiers determine spell effectiveness(now called complexity)
-* Scalable
+Spells are the main offensive method of winning the game. They are ranked in tiers (called complexity) which detail the number of elements required to make this spell possible. The spells are ‘scalable’ as tiers (complexity) stack up to three. There is a bonus complexity, which results from a complexity three spell combined with an in-game collectible. 
 * Contributes to knocking opponent off the stage
 * Assumption: Every complexity 2 or higher spell, will be composed of 2 spells (each of which can be a combination of other spells, including other complexity 2 or higher spells) 
 * Assumption: 'Doubling' up on spells, will result in a modifier(ie. stat increase), not a new spell
