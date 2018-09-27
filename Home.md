@@ -149,4 +149,4 @@ Special Items will randomly spawn in the arena during the battle, which can be c
 * [Unity](https://unity3d.com/)
 * [FL Studio](https://www.image-line.com/flstudio/)
 * [Komplete](https://www.native-instruments.com/en/products/komplete/)
-* [Blender] (https://www.blender.org/)
+* [Blender](https://www.blender.org/)
