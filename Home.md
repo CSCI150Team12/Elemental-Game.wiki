@@ -24,7 +24,16 @@
 ## <a name="intro"/>1. Intro
 ### <a name="intro-purpose"/>1.1 Purpose
 ### <a name="intro-overview"/>1.2 Overview
-   
+
+The remainder of this document includes 4 chapters. The second chapter explains the functionality of the 
+game. This includes the perspective of the game, the genre, the mechanics, visuals, and network.
+
+The third chapter provides the requirements specification and detailed descriptions of those specifications.
+
+The fourth chapter provides the different combinations available to the player depending on the complexity of the spells. This chapter also explains specialty items that are available to the player and what they are.
+
+The fifth chapter provides the tools used to create the game.
+
 ## <a name="description"/>2. Description
 
 ### <a name="description-combination"/>2.1 Combination
@@ -84,7 +93,7 @@ The collectibles will fall from the sky. The rate of collectibles falling will i
 * Assumption: 'Doubling' up on spells, will result in a modifier(ie. stat increase), not a new spell
 
 ## <a name="elemental-combinations"/>4. Elemental Combinations
-### <a name="elemental-combinations-complexity-2"/>3.1 Complexity 2
+### <a name="elemental-combinations-complexity-2"/>4.1 Complexity 2
 
 | Reactants| Product |
 |----------|---------|
@@ -140,3 +149,4 @@ Special Items will randomly spawn in the arena during the battle, which can be c
 * [Unity](https://unity3d.com/)
 * [FL Studio](https://www.image-line.com/flstudio/)
 * [Komplete](https://www.native-instruments.com/en/products/komplete/)
+* [Blender] (https://www.blender.org/)
