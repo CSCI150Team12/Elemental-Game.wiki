@@ -170,3 +170,4 @@ Collection Items will randomly spawn in the arena during the battle, which can b
 * [Komplete](https://www.native-instruments.com/en/products/komplete/)
 * [Blender](https://www.blender.org/)
 * [Visual Studio](https://visualstudio.microsoft.com/vs/)
+* [Mixamo](https://www.mixamo.com)
