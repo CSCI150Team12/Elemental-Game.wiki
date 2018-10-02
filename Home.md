@@ -89,6 +89,8 @@ The collectibles will fall from the sky. The rate of collectibles falling will i
 * Mouse scroll zooms
 * When player takes damage, they are more effected by spells
 * Double Jumps
+* Animated
+* Low Poly style wizards
 * Dashes
 ### <a name="requirements-elemental-combination"/>3.5 Elemental Combination
 * Queue for elements
