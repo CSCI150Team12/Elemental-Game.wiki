@@ -66,35 +66,35 @@ Early testing for the multiplayer can be performed with one of the players hosti
 
 ## <a name="requirements"/>3. Requirements
 ### <a name="requirements-network"/>3.1 Network
-**ID:FR1**
-TITLE: Network
-DESC: The players, spells, and collectibles must be synchronized across the clients and server. Each user should see the same thing on their screen. There must be server hosting the game.
-RAT: In order for two people to play against each other.
+**ID:FR1**<br />
+TITLE: Network<br />
+DESC: The players, spells, and collectibles must be synchronized across the clients and server. Each user should see the same thing on their screen. There must be server hosting the game.<br />
+RAT: In order for two people to play against each other.<br />
 DEP: None. 
 
 ### <a name="requirements-collection"/>3.2 Collection
-**ID:FR2**
-TITLE: Collectibles
+**ID:FR2**<br />
+TITLE: Collectibles<br />
 DESC: The collectibles will fall from the sky. The rate of collectibles falling will increase with time. The user will only have one collectible at a time. The types of collectibles are the following:
 * Consumables
 * Modifiers
-* Special Spells
-RAT: In order for players to have collectibles to use in game.
+* Special Spells<br />
+RAT: In order for players to have collectibles to use in game.<br />
 DEP: None.
 ### <a name="requirements-stage-design"/>3.3 Stage Design
-**ID:FR3**
-TITLE: Stage design
+**ID:FR3**<br />
+TITLE: Stage design<br />
 DESC: 
 * Dynamic / Shifts
 * Blocky
 * Low Poly
 * Destructible
-* Verticality
-RAT: In order to have a map or stage for players to play on.
+* Verticality<br />
+RAT: In order to have a map or stage for players to play on.<br />
 DEP: None.
 ### <a name="requirements-player"/>3.4 Player
-**ID:FR4**
-TITLE: Player
+**ID:FR4**<br />
+TITLE: Player<br />
 DESC: 
 * WASD
 * Player looks at mouse location
@@ -107,27 +107,27 @@ DESC:
 * Double Jumps
 * Animated
 * Low Poly style wizards
-* Dashes
-RAT: In order for player to have ability to control character in game.
+* Dashes<br />
+RAT: In order for player to have ability to control character in game.<br />
 DEP: None.
 ### <a name="requirements-elemental-combination"/>3.5 Elemental Combination
-**ID:FR5**
-TITLE: Elemental combination
+**ID:FR5**<br />
+TITLE: Elemental combination<br />
 DESC:
 * Queue for elements
 * Data structure for how spells are combined
 * Element Tiers for spell system (now called complexity)
-* Start with base 4
-RAT: In order for players to be able to combine elements to cast spells.
+* Start with base 4<br />
+RAT: In order for players to be able to combine elements to cast spells.<br />
 DEP: None.
 ### <a name="requirements-spells"/>3.6 Spells
-**ID:FR6**
-TITLE: Spells
+**ID:FR6**<br />
+TITLE: Spells<br />
 DESC: Spells are the main offensive method of winning the game. They are ranked in tiers (called complexity) which detail the number of elements required to make this spell possible. The spells are ‘scalable’ as tiers (complexity) stack up to three. There is a bonus complexity, which results from a complexity three spell combined with an in-game collectible. 
 * Contributes to knocking opponent off the stage
 * Assumption: Every complexity 2 or higher spell, will be composed of 2 spells (each of which can be a combination of other spells, including other complexity 2 or higher spells) 
-* Assumption: 'Doubling' up on spells, will result in a modifier(ie. stat increase), not a new spell
-RAT: In order for players to have different spells with different stats.
+* Assumption: 'Doubling' up on spells, will result in a modifier(ie. stat increase), not a new spell<br />
+RAT: In order for players to have different spells with different stats.<br />
 DEP: None.
 ## <a name="elemental-combinations"/>4. Elemental Combinations
 The spell system involves the combinations of up to three unique elements/spells and one optional collectible item. The three element(s) combination will combine two elements at a time, this will create a spell which will be available for one element combination.If the two elements are the same, a modifier will be applied to the current element and it will be available to be combined with other elements. This modifier bonus will stack up to three times, keep in mind that because elemental combination is sequential you can only apply modifiers to elements and not spells (you can however use a modified element in your spell). Examples have been provided below to demonstrate how two elements combine to make a spell and this spell can then be used with an element to create another spell. To avoid confusion, the term complexity has been introduced which describes how many elements are required to realize the spell. Since we are limiting the spell combination to three unique element/spell the example only goes up to complexity three. Diagrams of higher order combinations are provided only to demonstrate how quickly the spell counter increase. 
