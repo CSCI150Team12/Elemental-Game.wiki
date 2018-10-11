@@ -131,7 +131,12 @@ RAT: In order for players to have different spells with different stats.<br />
 DEP: None.
 ## <a name="elemental-combinations"/>4. Elemental Combinations
 The spell system involves the combinations of up to three unique elements/spells and one optional collectible item. The three element(s) combination will combine two elements at a time, this will create a spell which will be available for one element combination.If the two elements are the same, a modifier will be applied to the current element and it will be available to be combined with other elements. This modifier bonus will stack up to three times, keep in mind that because elemental combination is sequential you can only apply modifiers to elements and not spells (you can however use a modified element in your spell). Examples have been provided below to demonstrate how two elements combine to make a spell and this spell can then be used with an element to create another spell. To avoid confusion, the term complexity has been introduced which describes how many elements are required to realize the spell. Since we are limiting the spell combination to three unique element/spell the example only goes up to complexity three. Diagrams of higher order combinations are provided only to demonstrate how quickly the spell counter increase. 
-![complexity2](https://imgur.com/a/6TMAf7d)
+![Complexity 2](https://i.imgur.com/5N7dVv2.jpg)
+![Complexity 3](https://i.imgur.com/HQi9xCM.jpg)
+![Complexity 4](https://i.imgur.com/zfs45Nf.jpg)
+![Complexity 5](https://i.imgur.com/YmRN9q5.jpg)
+
+
 ### <a name="elemental-combinations-complexity-2"/>4.1 Complexity 2
 
 | Reactants| Product |
