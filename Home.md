@@ -190,9 +190,12 @@ Collection Items will randomly spawn in the arena during the battle, which can b
 * Worm Hole
 
 ## <a name="diagrams"/>5. Diagrams
+### 5.1 Class Diagrams
 ![Combo Diagram](https://i.imgur.com/QgFdyon.png)
 ![Spell Diagram](https://i.imgur.com/RcS8RIs.png)
+### 5.2 Use Case Diagram
 ![Use Case](https://www.lucidchart.com/publicSegments/view/df962749-e84c-400a-b98a-617f38d39553/image.png)
+### 5.3 Wireframe Diagrams
 ![Main Menu](https://imgur.com/nsmS3bN.png)
 ![Host Screen](https://imgur.com/KkfM51C.png)
 ![Join Screen](https://imgur.com/f8WLv5b.png)
