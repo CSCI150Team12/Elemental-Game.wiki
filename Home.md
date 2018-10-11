@@ -109,7 +109,7 @@ DESC:
 * Low Poly style wizards
 * Dashes<br />
 RAT: In order for player to have ability to control character in game.<br />
-DEP: None.
+DEP: 3.5, 3.6.
 ### <a name="requirements-elemental-combination"/>3.5 Elemental Combination
 **ID:FR5**<br />
 TITLE: Elemental combination<br />
