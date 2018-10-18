@@ -141,38 +141,38 @@ The spell system involves the combinations of up to three unique elements/spells
 
 | Reactants| Product |
 |----------|---------|
-| Air + Fire | Fireball |
-| Air + Water | Ice |
-| Air + Earth | Dust |
-| Fire + Water | Steam |
-| Fire + Earth | Magma |
-| Water + Earth | Mud |
+| Air + Fire | **Fireball** |
+| Air + Water | **Ice** |
+| Air + Earth | **Sand** |
+| Fire + Water | **Steam** |
+| Fire + Earth | **Magma** |
+| Water + Earth | **Mud** |
 
 ### <a name="elemental-combinations-complexity-3"/>4.2 Complexity 3
 
 | Reactants | Product |
 |-----------|---------|
-| Air + Fireball | 2 Fireballs |
+| Air + Fireball | **2 Fireballs** |
 | Air + Ice | Snow |
-| Air + Dust | Tornado |
+| Air + Sand | Tornado |
 | Air + Steam | Fog |
-| Air + Magma | Stone|
+| Air + Magma | **Stone** |
 | Air + Mud | Dirt |
 | Fire + Fireball | Bigger Fireball |
 | Fire + Ice | Water |
-| Fire + Dust | Ash |
+| Fire + Sand | **Glass** |
 | Fire + Steam | Air |
 | Fire + Magma | Plasma |
 | Fire + Mud | Brick |
-| Water + Fireball | Steam ball |
+| Water + Fireball | **Steam ball** |
 | Water + Ice | Glacier |
-| Water + Dust | Mud |
+| Water + Sand | **Quicksand** |
 | Water + Steam | Cloud |
 | Water + Magma | Obsidian |
 | Water + Mud | Mud |
-| Earth + Fireball | Lava Ball |
+| Earth + Fireball | **Lava Ball** |
 | Earth + Ice | Tundra |
-| Earth + Dust | Desert |
+| Earth + Sand | Desert |
 | Earth + Steam | Geyser |
 | Earth + Magma | Volcano |
 | Earth + Mud | Swamp |
@@ -182,9 +182,9 @@ Collection Items will randomly spawn in the arena during the battle, which can b
 * Dark
 * Light
 * Death
-* Life
+* **Life**
 * Aether
-* Black Hole
+* **Black Hole**
 * Tesseract
 * Invisible
 * Worm Hole
