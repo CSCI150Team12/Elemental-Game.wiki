@@ -144,7 +144,7 @@ The spell system involves the combinations of up to three unique elements/spells
 | Air + Fire | **Fireball** | Player shoots out a fireball that sets opponents on fire. |
 | Air + Water | **Ice** | Player expels a stream of cold air that freezes opponents into a block of ice. |
 | Air + Earth | **Sand** | Player expels a stream of sand that pushes and damages opponents. |
-| Fire + Water | **Steam** | Player expels a stream of steam that pushes and damages opponents. |
+| Fire + Water | **Steam** | Player expels a area effect of steam that pushes and damages opponents. |
 | Fire + Earth | **Magma** | Player expels a stream of magma that sticks to opponents and sets them on fire. |
 | Water + Earth | **Mud** | Player expels a stream of mud that sticks to opponents and slows them down. |
 
@@ -164,7 +164,7 @@ The spell system involves the combinations of up to three unique elements/spells
 | Fire + Steam | Air |
 | Fire + Magma | Plasma |
 | Fire + Mud | Brick |
-| Water + Fireball | **Steam ball** | Player shoots out a ball of steam that damages and pushes opponents. |
+| Water + Fireball | **Steam ball** | Player shoots out a ball of steam that damages and pushes opponents in an area effect. |
 | Water + Ice | Glacier |
 | Water + Sand | **Quicksand** | A tile in front of the player turns into a quicksand tile. The tile will slowly pull opponents down. |
 | Water + Steam | Cloud |
