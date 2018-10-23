@@ -139,38 +139,38 @@ The spell system involves the combinations of up to three unique elements/spells
 
 ### <a name="elemental-combinations-complexity-2"/>4.1 Complexity 2
 
-| Reactants| Product |
-|----------|---------|
-| Air + Fire | **Fireball** |
-| Air + Water | **Ice** |
-| Air + Earth | **Sand** |
-| Fire + Water | **Steam** |
-| Fire + Earth | **Magma** |
-| Water + Earth | **Mud** |
+| Reactants| Product | Description |
+|----------|---------|---------|
+| Air + Fire | **Fireball** | Player shoots out a fireball that sets opponents on fire. |
+| Air + Water | **Ice** | Player expels a stream of cold air that freezes opponents into a block of ice. |
+| Air + Earth | **Sand** | Player expels a stream of sand that pushes and damages opponents. |
+| Fire + Water | **Steam** | Player expels a stream of steam that pushes and damages opponents. |
+| Fire + Earth | **Magma** | Player expels a stream of magma that sticks to opponents and sets them on fire. |
+| Water + Earth | **Mud** | Player expels a stream of mud that sticks to opponents and slows them down. |
 
 ### <a name="elemental-combinations-complexity-3"/>4.2 Complexity 3
 
-| Reactants | Product |
-|-----------|---------|
-| Air + Fireball | **2 Fireballs** |
+| Reactants | Product | Description|
+|-----------|---------|---------|
+| Air + Fireball | **2 Fireballs** | Player shoots out 2 fireballs that spin and set opponents on fire. |
 | Air + Ice | Snow |
 | Air + Sand | Tornado |
 | Air + Steam | Fog |
-| Air + Magma | **Stone** |
+| Air + Magma | **Stone** | Player shoots out a large bolder that pushes opponents and damages them. |
 | Air + Mud | Dirt |
-| Fire + Fireball | Bigger Fireball |
+| Fire + Fireball | Bigger Fireball | Player shoots out a large fireball that sets opponents on fire. |
 | Fire + Ice | Water |
 | Fire + Sand | **Glass** |
 | Fire + Steam | Air |
 | Fire + Magma | Plasma |
 | Fire + Mud | Brick |
-| Water + Fireball | **Steam ball** |
+| Water + Fireball | **Steam ball** | Player shoots out a ball of steam that damages and pushes opponents. |
 | Water + Ice | Glacier |
-| Water + Sand | **Quicksand** |
+| Water + Sand | **Quicksand** | A tile in front of the player turns into a quicksand tile. The tile will slowly pull opponents down. |
 | Water + Steam | Cloud |
 | Water + Magma | Obsidian |
 | Water + Mud | Mud |
-| Earth + Fireball | **Lava Ball** |
+| Earth + Fireball | **Magma Ball** | Player shoots out a ball of magma that sticks to opponents and sets them on fire |
 | Earth + Ice | Tundra |
 | Earth + Sand | Desert |
 | Earth + Steam | Geyser |
@@ -179,15 +179,18 @@ The spell system involves the combinations of up to three unique elements/spells
 
 ### <a name="elemental-combinations-specials"/>4.3 Collection Items
 Collection Items will randomly spawn in the arena during the battle, which can be classified into three subcategories, special elements, consumables and modifiers.  The special elements may be combined with other elements to create new-fresh spells, or used by themselves. While Modifiers and consumables will affect the users stats directly, which may be applied upon pickup or used at a strategic time. Below is a list of some of the Collection items that may be introduced into the game.  
-* Dark
-* Light
-* Death
-* **Life**
-* Aether
-* **Black Hole**
-* Tesseract
-* Invisible
-* Worm Hole
+
+| Element | Description |
+|----------|---------|
+| Dark |
+| Light |
+| Death |
+| **Life** | Reduced the damage percentage on that player. |
+| Aether |
+| **Black Hole** | Player shoots out a black hole that slows down and stops at a certain point. Players, spells, and objects are pulled toward the black hole. After a duration of time, the black hole explodes and expels everything that it pulled in. |
+| Tesseract |
+| Invisible |
+| Worm Hole |
 
 ## <a name="diagrams"/>5. Diagrams
 ### 5.1 Class Diagrams
