@@ -7,9 +7,9 @@
 &nbsp;&nbsp; [2.1 Combination](#description-combination)<br />
 &nbsp;&nbsp; [2.2 Gameplay](#description-gameplay)<br />
 &nbsp;&nbsp; [2.3 Audio and Visuals](#description-AV)<br />
-&nbsp;&nbsp; [2.4 Network](#description-network)<br />
+&nbsp;&nbsp; [2.4 Multiplayer](#description-network)<br />
 [3. Requirements](#requirements)<br />
-&nbsp;&nbsp; [3.1 Network](#requirements-network)<br />
+&nbsp;&nbsp; [3.1 Multiplayer](#requirements-network)<br />
 &nbsp;&nbsp; [3.2 Collection](#requirements-collection)<br />
 &nbsp;&nbsp; [3.3 Stage Design](#requirements-stage-design)<br />
 &nbsp;&nbsp; [3.4 Player](#requirements-player)<br />
@@ -32,7 +32,7 @@ The Elemental PC game was envisioned and designed to allow the user to explore t
 ### <a name="intro-overview"/>1.2 Overview
 
 The remainder of this document includes 5 chapters. The second chapter explains the functionality of the 
-game. This includes the perspective of the game, the genre, the mechanics, visuals, and network.
+game. This includes the perspective of the game, the genre, the mechanics, visuals, and multiplayer.
 
 The third chapter provides the requirements specification and detailed descriptions of those specifications.
 
@@ -61,14 +61,14 @@ The user interface will consist of simple menus with buttons and sliders for hos
 
 The players will be humans with wizard hats and robes. It will be rigged and animated as the player moves. They will be holding a staff or wand to cast the spells.
 
-### <a name="description-network"/>2.4 Network
-Early testing for the multiplayer can be performed with one of the players hosting the server on a local LAN, and other players on the same LAN connecting to the host.  The final setup for the server may be setup and hosted by our team, or it may be hosted through UNITY, for a monthly fee.The server would need to be able to host multiple games at a time, and have enough bandwidth to support the real time game play.  
+### <a name="description-network"/>2.4 Multiplayer
+Early testing for the multiplayer can be performed with one of the players on a local computer using game controllers.  The final setup for the server may be setup and hosted by our team, or it may be hosted through UNITY, for a monthly fee.The server would need to be able to host multiple games at a time, and have enough bandwidth to support the real time game play.  
 
 ## <a name="requirements"/>3. Requirements
 ### <a name="requirements-network"/>3.1 Network
 **ID:FR1**<br />
 TITLE: Network<br />
-DESC: The players, spells, and collectibles must be synchronized across the clients and server. Each user should see the same thing on their screen. There must be server hosting the game.<br />
+DESC: The players, spells, and collectibles must be synchronized across the clients and server if a networked version is created. Each user should see the same thing on their screen. There may be server hosting the game.<br />
 RAT: In order for two people to play against each other.<br />
 DEP: None. 
 
@@ -194,8 +194,7 @@ Collection Items will randomly spawn in the arena during the battle, which can b
 
 ## <a name="diagrams"/>5. Diagrams
 ### 5.1 Class Diagrams
-![Combo Diagram](https://i.imgur.com/QgFdyon.png)
-![Spell Diagram](https://i.imgur.com/RcS8RIs.png)
+![Combo Diagram](https://www.lucidchart.com/publicSegments/view/6266863c-9148-44ba-927d-bc92ee8aed50/image.png)
 ### 5.2 Use Case Diagram
 ![Use Case](https://www.lucidchart.com/publicSegments/view/df962749-e84c-400a-b98a-617f38d39553/image.png)
 ### 5.3 Wireframe Diagrams
