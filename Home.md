@@ -182,15 +182,15 @@ Collection Items will randomly spawn in the arena during the battle, which can b
 
 | Element | Description |
 |----------|---------|
-| Dark |
-| Light |
-| Death |
+| Dark | Make it difficult for the players to find each other for a short duration. Would still be able to illuminate the map with certain spells including Fire. |
+| Light | Blinds the characters for a short duration, making it difficult to see. Would not be able to illuminate the map. |
+| Death | Damage the characters that remain in the area of effect spell. |
 | **Life** | Reduced the damage percentage on that player. |
 | Aether |
 | **Black Hole** | Player shoots out a black hole that slows down and stops at a certain point. Players, spells, and objects are pulled toward the black hole. After a duration of time, the black hole explodes and expels everything that it pulled in. |
-| Tesseract |
-| Invisible |
-| Worm Hole |
+| Tesseract | Changes the perspective of the map for a short duration. |
+| Invisible | Makes the player invisible for a short duration. |
+| Worm Hole | Creates two portals on the map, allowing the characters to enter either and come out of the other portal. |
 
 ## <a name="diagrams"/>5. Diagrams
 ### 5.1 Class Diagrams
