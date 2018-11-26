@@ -191,10 +191,14 @@ Collection Items will randomly spawn in the arena during the battle, which can b
 | **Tesseract** | Changes the perspective of the map for a short duration. |
 | **Invisibility** | Makes the player nearly invisible for a short duration. |
 | Worm Hole | Creates two portals on the map, allowing the characters to enter either and come out of the other portal. |
+| **Possess**| When cast on the opponent, the caster gains control of their character for a short duration. |
 
 
 | Modifiers | Description |
 |----------|---------|
+| Small Health Potion | Cures 20 damage from user when picked up. |
+| **Health Potion**| Cures 50 damage from user when picked up. |
+| **Speed Boost**| Doubles the characters moving speed for a short duration. |
 
 ## <a name="diagrams"/>5. Diagrams
 ### 5.1 Class Diagrams
