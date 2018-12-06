@@ -221,3 +221,4 @@ Collection Items will randomly spawn in the arena during the battle, which can b
 * [Visual Studio](https://visualstudio.microsoft.com/vs/)
 * [Mixamo](https://www.mixamo.com)
 * [Discord](https://discordapp.com)
+* [GitHub Desktop](https://desktop.github.com)
