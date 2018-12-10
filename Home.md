@@ -75,10 +75,9 @@ DEP: None.
 ### <a name="requirements-collection"/>3.2 Collection
 **ID:FR2**<br />
 TITLE: Collectibles<br />
-DESC: The collectibles will fall from the sky. The rate of collectibles falling will increase with time. The user will only have one collectible at a time. The types of collectibles are the following:
-* Consumables
-* Modifiers
-* Special Spells<br />
+DESC: The collectibles will fall from the sky. The rate of collectibles falling will increase with time. The user may have as many Special Collectables as their queue allows. There is no limit to the amount of Modifier Collectables the user may pick up, since the stats are applied immediately to the users stats. The types of collectibles are the following:
+* Modifier Collectables 
+* Special Collectable Spells<br />
 RAT: In order for players to have collectibles to use in game.<br />
 DEP: None.
 ### <a name="requirements-stage-design"/>3.3 Stage Design
