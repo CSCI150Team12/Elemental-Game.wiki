@@ -61,8 +61,10 @@ The user interface will consist of simple menus with buttons and sliders for hos
 
 The players will be humans with wizard hats and robes. It will be rigged and animated as the player moves. They will be holding a staff or wand to cast the spells.
 
-### <a name="description-network"/>2.4 Multiplayer
-Early testing for the multiplayer can be performed with one of the players on a local computer using game controllers.  The final setup for the server may be setup and hosted by our team, or it may be hosted through UNITY, for a monthly fee.The server would need to be able to host multiple games at a time, and have enough bandwidth to support the real time game play.  
+### <a name="description-Multiplayer"/>2.4 Multiplayer
+Early testing for the multiplayer can be performed with one of the players on a local computer using game controllers. A second player was added, in which the multiplayer system remained on the local system, in which the players played on a shared screen.  
+
+Future implementations may allow for gameplay over a network. The server may be setup and hosted by our team, or it may be hosted through UNITY, for a monthly fee.The server would need to be able to host multiple games at a time, and have enough bandwidth to support the real time game play.  
 
 ## <a name="requirements"/>3. Requirements
 ### <a name="requirements-Multiplayer"/>3.1 Multiplayer
