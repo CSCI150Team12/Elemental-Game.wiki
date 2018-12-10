@@ -65,10 +65,10 @@ The players will be humans with wizard hats and robes. It will be rigged and ani
 Early testing for the multiplayer can be performed with one of the players on a local computer using game controllers.  The final setup for the server may be setup and hosted by our team, or it may be hosted through UNITY, for a monthly fee.The server would need to be able to host multiple games at a time, and have enough bandwidth to support the real time game play.  
 
 ## <a name="requirements"/>3. Requirements
-### <a name="requirements-network"/>3.1 Network
+### <a name="requirements-Multiplayer"/>3.1 Multiplayer
 **ID:FR1**<br />
-TITLE: Network<br />
-DESC: The players, spells, and collectibles must be synchronized across the clients and server if a networked version is created. Each user should see the same thing on their screen. There may be server hosting the game.<br />
+TITLE: Multiplayer<br />
+DESC: Elementalists will be a local multiplayer game, where the two players share the same screen, with each player being able to see exactly what the other player is able to see. The players will be able to control their character through controllers connected to the system.  <br />
 RAT: In order for two people to play against each other.<br />
 DEP: None. 
 
