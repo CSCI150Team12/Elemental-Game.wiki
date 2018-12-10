@@ -74,7 +74,7 @@ DESC: Elementalists will be a local multiplayer game, where the two players shar
 RAT: In order for two people to play against each other.<br />
 DEP: None. 
 
-### <a name="requirements-collection"/>3.2 Collection
+### <a name="requirements-Collectibles"/>3.2 Collectibles
 **ID:FR2**<br />
 TITLE: Collectibles<br />
 DESC: The collectibles will fall from the sky. The rate of collectibles falling will increase with time. The user may have as many Special Collectables as their queue allows. There is no limit to the amount of Modifier Collectables the user may pick up, since the stats are applied immediately to the users stats. The types of collectibles are the following:
