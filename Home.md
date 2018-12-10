@@ -186,17 +186,17 @@ Collection Items will randomly spawn in the arena during the battle, which can b
 | **Light** | Blinds the characters for a short duration, making it difficult to see. Would not be able to illuminate the map. |
 | **Death** | Damage the characters that remain in the area of effect spell. |
 | **Life** | Reduced the damage percentage on that player. |
-| Aether |
 | **Black Hole** | Player shoots out a black hole that slows down and stops at a certain point. Players, spells, and objects are pulled toward the black hole. After a duration of time, the black hole explodes and expels everything that it pulled in. |
 | **Tesseract** | Changes the perspective of the map for a short duration. |
 | **Invisibility** | Makes the player nearly invisible for a short duration. |
 | Worm Hole | Creates two portals on the map, allowing the characters to enter either and come out of the other portal. |
 | **Possess**| When cast on the opponent, the caster gains control of their character for a short duration. |
+| **Polymorph**| Transforms the target into a turtle for a short duration.
 
 
 | Modifiers | Description |
 |----------|---------|
-| Small Health Potion | Cures 20 damage from user when picked up. |
+| **Small Health Potion** | Cures 20 damage from user when picked up. |
 | **Health Potion**| Cures 50 damage from user when picked up. |
 | **Speed Boost**| Doubles the characters moving speed for a short duration. |
 
