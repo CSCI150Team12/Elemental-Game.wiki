@@ -226,3 +226,6 @@ Collection Items will randomly spawn in the arena during the battle, which can b
 * [Mixamo](https://www.mixamo.com)
 * [Discord](https://discordapp.com)
 * [GitHub Desktop](https://desktop.github.com)
+
+## <a name="downloads"/>7. Downloads
+* [Windows x86_64](https://drive.google.com/file/d/1w9gY_zVMc988rtB5GklR5YmAIFiGVejb/view?usp=sharing)
