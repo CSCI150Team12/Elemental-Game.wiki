@@ -77,7 +77,7 @@ DEP: None.
 ### <a name="requirements-Collectibles"/>3.2 Collectibles
 **ID:FR2**<br />
 TITLE: Collectibles<br />
-DESC: The collectibles will fall from the sky. The rate of collectibles falling will increase with time. The user may have as many Special Collectables as their queue allows. There is no limit to the amount of Modifier Collectables the user may pick up, since the stats are applied immediately to the users stats. The types of collectibles are the following:
+DESC: The collectibles will fall from the sky. The rate of collectibles falling will increase with time. The user may have as many Special Elements as their queue allows. There is no limit to the amount of Modifier Collectables the user may pick up, since the stats are applied immediately to the users stats. The types of collectibles are the following:
 * Modifier Collectables 
 * Special Collectable Spells<br />
 RAT: In order for players to have collectibles to use in game.<br />
@@ -179,7 +179,7 @@ The spell system involves the combinations of up to three unique elements/spells
 | Earth + Mud | Swamp |
 
 ### <a name="elemental-combinations-specials"/>4.3 Collection Items
-Collection Items will randomly spawn in the arena during the battle, which can be classified into three subcategories, special elements, consumables and modifiers.  The special elements may be combined with other elements to create new-fresh spells, or used by themselves. While Modifiers and consumables will affect the users stats directly, which may be applied upon pickup or used at a strategic time. Below is a list of some of the Collection items that may be introduced into the game.  
+Collection Items will randomly spawn in the arena during the battle, which can be classified into two subcategories, special elements, and modifiers.  The special elements may be combined with other elements to create new-fresh spells, or used by themselves. While Modifiers will affect the users stats directly, which may be applied upon pickup. Below is a list of some of the Collection items that may be introduced into the game.  
 
 | Special Elements | Description |
 |----------|---------|
