@@ -21,6 +21,7 @@
 &nbsp;&nbsp; [4.3 Specials](#elemental-combinations-specials)<br />
 [5. Diagrams](#diagrams)<br />
 [6. Tools](#tools)<br />
+[7. Downloads](#downloads)<br />
 
 ## <a name="intro"/>1. Intro
 ### <a name="intro-purpose"/>1.1 Purpose
@@ -229,3 +230,4 @@ Collection Items will randomly spawn in the arena during the battle, which can b
 
 ## <a name="downloads"/>7. Downloads
 * [Windows x86_64](https://drive.google.com/file/d/1w9gY_zVMc988rtB5GklR5YmAIFiGVejb/view?usp=sharing)
+* [Mac OS X](https://drive.google.com/file/d/1jVPAr-w76mo8UOQKUIGG1iXR-ZqYRYIt/view?usp=sharing)
