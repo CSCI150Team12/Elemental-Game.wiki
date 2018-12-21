@@ -9,12 +9,16 @@
 &nbsp;&nbsp; [2.3 Audio and Visuals](#description-AV)<br />
 &nbsp;&nbsp; [2.4 Multiplayer](#description-network)<br />
 [3. Requirements](#requirements)<br />
-&nbsp;&nbsp; [3.1 Multiplayer](#requirements-network)<br />
-&nbsp;&nbsp; [3.2 Collection](#requirements-collection)<br />
-&nbsp;&nbsp; [3.3 Stage Design](#requirements-stage-design)<br />
-&nbsp;&nbsp; [3.4 Player](#requirements-player)<br />
+&nbsp;&nbsp; [3.1 Player](#requirements-player)<br />
+&nbsp;&nbsp; [3.2 Multiplayer](#requirements-network)<br />
+&nbsp;&nbsp; [3.3 Collection](#requirements-collection)<br />
+&nbsp;&nbsp; [3.4 Stage Design](#requirements-stage-design)<br />
 &nbsp;&nbsp; [3.5 Elemental Combination](#requirements-elemental-combination)<br />
 &nbsp;&nbsp; [3.6 Spells](#requirements-spells)<br />
+&nbsp;&nbsp; [3.7 Main menu](#requirements-mainmenu)<br />
+&nbsp;&nbsp; [3.8 Options menu](#requirements-options)<br />
+&nbsp;&nbsp; [3.9 Pause menu](#requirements-pausemenu)<br />
+
 [4. Elemental Combinations](#elemental-combinations)<br />
 &nbsp;&nbsp; [4.1 Complexity 2](#elemental-combinations-complexity-2)<br />
 &nbsp;&nbsp; [4.2 Complexity 3](#elemental-combinations-complexity-3)<br />
@@ -135,6 +139,27 @@ DESC: Spells are the main offensive method of winning the game. They are ranked 
 * Assumption: 'Doubling' up on spells, will result in a modifier(ie. stat increase), not a new spell<br />
 RAT: In order for players to have different spells with different stats.<br />
 DEP: FR5
+
+### <a name="requirements-mainmenu"/>3.7 Main Menu
+**ID:FR7**<br />
+TITLE: Main menu<br />
+DESC: Menu containing various buttons allowing players to start playing game, adjust settings, and quit the game.
+RAT: In order for players to be able to have a central starting point from where to access all the game's core functions.<br />
+DEP: None.
+
+### <a name="requirements-options"/>3.8 Options Menu
+**ID:FR8**<br />
+TITLE: Options menu<br />
+DESC: Menu containing various settings for adjusting volume and graphics settings.
+RAT: In order for players to be able to adjust how the game looks, performs, and sounds on their computers.<br />
+DEP: FR7
+
+### <a name="requirements-pausemenu"/>3.9 Pause Menu
+**ID:FR9**<br />
+TITLE: Pause menu<br />
+DESC: Menu accessible during gameplay allowing various functions such as restarting level, adjusting settings, and going to main menu.
+RAT: In order for players to be able to adjust settings mid-game, restart level, and go go to main menu.<br />
+DEP: FR7, FR8
 
 ## Non-Functional Requirements
 * The game must run on a computer with at least 8 GB ram at 30 fps
