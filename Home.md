@@ -169,22 +169,22 @@ DEP: FR7, FR8
 
 ## <a name="nonfunctionalrequirements"/>3.2 Non-Functional Requirements
 ### <a name="requirements-gameperformance"/>3.2.1 Game Performance
-**ID: NFR1**
-TITLE: Game Performance
-DESC: The game shall run on a computer with at least 8 GB ram at 30 fps.
-RAT: In order for the user to run the game smoothly. 
+**ID: NFR1**<br />
+TITLE: Game Performance<br />
+DESC: The game shall run on a computer with at least 8 GB ram at 30 fps.<br />
+RAT: In order for the user to run the game smoothly. <br />
 DEP: None. 
 ### <a name="requirements-controllermastery"/>3.2.2 Controller Mastery
-**ID: NFR2**
-TITLE: Controller Mastery
-DESC: A new player will be able to understand the controls within 5 minutes of gameplay.
-RAT: In order for the user to play the game without frustration. 
+**ID: NFR2**<br />
+TITLE: Controller Mastery<br />
+DESC: A new player will be able to understand the controls within 5 minutes of gameplay.<br />
+RAT: In order for the user to play the game without frustration. <br />
 DEP: None. 
 ### <a name="requirements-platformcompatibility"/>3.2.3 Platform Compatibility
-**ID: NFR3**
-TITLE: Platform Compatibility
-DESC: Game shall run on Microsoft Windows and Mac OS X.
-RAT: In order for the game to run on two common platforms. 
+**ID: NFR3**<br />
+TITLE: Platform Compatibility<br />
+DESC: Game shall run on Microsoft Windows and Mac OS X.<br />
+RAT: In order for the game to run on two common platforms. <br />
 DEP: None.
 
 ## <a name="elemental-combinations"/>4. Elemental Combinations
