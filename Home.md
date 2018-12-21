@@ -10,8 +10,8 @@
 &nbsp;&nbsp; [2.4 Multiplayer](#description-network)<br />
 [3. Requirements](#requirements)<br />
 &nbsp;&nbsp; [3.1 Player](#requirements-player)<br />
-&nbsp;&nbsp; [3.2 Multiplayer](#requirements-network)<br />
-&nbsp;&nbsp; [3.3 Collection](#requirements-collection)<br />
+&nbsp;&nbsp; [3.2 Multiplayer](#requirements-Multiplayer<br />
+&nbsp;&nbsp; [3.3 Collection](#requirements-Collectibles)<br />
 &nbsp;&nbsp; [3.4 Stage Design](#requirements-stage-design)<br />
 &nbsp;&nbsp; [3.5 Elemental Combination](#requirements-elemental-combination)<br />
 &nbsp;&nbsp; [3.6 Spells](#requirements-spells)<br />
@@ -143,21 +143,21 @@ DEP: FR5
 ### <a name="requirements-mainmenu"/>3.7 Main Menu
 **ID:FR7**<br />
 TITLE: Main menu<br />
-DESC: Menu containing various buttons allowing players to start playing game, adjust settings, and quit the game.
+DESC: Menu containing various buttons allowing players to start playing game, adjust settings, and quit the game.<br />
 RAT: In order for players to be able to have a central starting point from where to access all the game's core functions.<br />
 DEP: None.
 
 ### <a name="requirements-options"/>3.8 Options Menu
 **ID:FR8**<br />
 TITLE: Options menu<br />
-DESC: Menu containing various settings for adjusting volume and graphics settings.
+DESC: Menu containing various settings for adjusting volume and graphics settings.<br />
 RAT: In order for players to be able to adjust how the game looks, performs, and sounds on their computers.<br />
 DEP: FR7
 
 ### <a name="requirements-pausemenu"/>3.9 Pause Menu
 **ID:FR9**<br />
 TITLE: Pause menu<br />
-DESC: Menu accessible during gameplay allowing various functions such as restarting level, adjusting settings, and going to main menu.
+DESC: Menu accessible during gameplay allowing various functions such as restarting level, adjusting settings, and going to main menu.<br />
 RAT: In order for players to be able to adjust settings mid-game, restart level, and go go to main menu.<br />
 DEP: FR7, FR8
 
