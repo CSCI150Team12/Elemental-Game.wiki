@@ -73,7 +73,7 @@ Future implementations may allow for gameplay over a network. The server may be 
 TITLE: Multiplayer<br />
 DESC: Elementalists will be a local multiplayer game, where the two players share the same screen, with each player being able to see exactly what the other player is able to see. The players will be able to control their character through controllers connected to the system.  <br />
 RAT: In order for two people to play against each other.<br />
-DEP: None. 
+DEP: 3.4
 
 ### <a name="requirements-Collectibles"/>3.2 Collectibles
 **ID:FR2**<br />
@@ -98,9 +98,8 @@ DEP: None.
 **ID:FR4**<br />
 TITLE: Player<br />
 DESC: 
-* WASD
-* Player looks at mouse location
-* Space Jump
+* Movement through WASD and game pad
+* Spacebar will cause Jump
 * Input for spells
 * Input for collectible use
 * Has Physics
@@ -110,8 +109,8 @@ DESC:
 * Animated
 * Low Poly style wizards
 * Dashes<br />
-RAT: In order for player to have ability to control character in game.<br />
-DEP: 3.5, 3.6.
+RAT: In order for user to have ability to control character in game.<br />
+DEP: None.
 ### <a name="requirements-elemental-combination"/>3.5 Elemental Combination
 **ID:FR5**<br />
 TITLE: Elemental combination<br />
@@ -130,10 +129,11 @@ DESC: Spells are the main offensive method of winning the game. They are ranked 
 * Assumption: Every complexity 2 or higher spell, will be composed of 2 spells (each of which can be a combination of other spells, including other complexity 2 or higher spells) 
 * Assumption: 'Doubling' up on spells, will result in a modifier(ie. stat increase), not a new spell<br />
 RAT: In order for players to have different spells with different stats.<br />
-DEP: None.
+DEP: 3.5
 ## Non-Functional Requirements
-The game will run on computer with 8 GB ram at 30 fps
-A new player will be able to understand the controls within 5 minutes of game-play
+* The game must run on a computer with at least 8 GB ram at 30 fps
+* A new player will be able to understand the controls within 5 minutes of gameplay
+* Game must run on Microsoft Windows and Mac OS X
 ## <a name="elemental-combinations"/>4. Elemental Combinations
 The spell system involves the combinations of up to three unique elements/spells and one optional collectible item. The three element(s) combination will combine two elements at a time, this will create a spell which will be available for one element combination.If the two elements are the same, a modifier will be applied to the current element and it will be available to be combined with other elements. This modifier bonus will stack up to three times, keep in mind that because elemental combination is sequential you can only apply modifiers to elements and not spells (you can however use a modified element in your spell). Examples have been provided below to demonstrate how two elements combine to make a spell and this spell can then be used with an element to create another spell. To avoid confusion, the term complexity has been introduced which describes how many elements are required to realize the spell. Since we are limiting the spell combination to three unique element/spell the example only goes up to complexity three. Diagrams of higher order combinations are provided only to demonstrate how quickly the spell counter increase. 
 ![Complexity 2](https://i.imgur.com/5N7dVv2.jpg)
