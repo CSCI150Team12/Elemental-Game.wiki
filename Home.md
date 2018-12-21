@@ -68,36 +68,11 @@ Early testing for the multiplayer can be performed with one of the players on a 
 Future implementations may allow for gameplay over a network. The server may be setup and hosted by our team, or it may be hosted through UNITY, for a monthly fee.The server would need to be able to host multiple games at a time, and have enough bandwidth to support the real time game play.  
 
 ## <a name="requirements"/>3. Requirements
-### <a name="requirements-Multiplayer"/>3.1 Multiplayer
-**ID:FR1**<br />
-TITLE: Multiplayer<br />
-DESC: Elementalists will be a local multiplayer game, where the two players share the same screen, with each player being able to see exactly what the other player is able to see. The players will be able to control their character through controllers connected to the system.  <br />
-RAT: In order for two people to play against each other.<br />
-DEP: 3.4
 
-### <a name="requirements-Collectibles"/>3.2 Collectibles
-**ID:FR2**<br />
-TITLE: Collectibles<br />
-DESC: The collectibles will fall from the sky. The rate of collectibles falling will increase with time. The user may have as many Special Elements as their queue allows. There is no limit to the amount of Modifier Collectables the user may pick up, since the stats are applied immediately to the users stats. The types of collectibles are the following:
-* Modifier Collectables 
-* Special Collectable Spells<br />
-RAT: In order for players to have collectibles to use in game.<br />
-DEP: None.
-### <a name="requirements-stage-design"/>3.3 Stage Design
-**ID:FR3**<br />
-TITLE: Stage design<br />
-DESC: 
-* Dynamic / Shifts
-* Blocky
-* Low Poly
-* Destructible
-* Verticality<br />
-RAT: In order to have a map or stage for players to play on.<br />
-DEP: None.
-### <a name="requirements-player"/>3.4 Player
-**ID:FR4**<br />
+### <a name="requirements-player"/>3.1 Player
+**ID:FR1**<br />
 TITLE: Player<br />
-DESC: 
+DESC:
 * Movement through WASD and game pad
 * Spacebar will cause Jump
 * Input for spells
@@ -111,6 +86,35 @@ DESC:
 * Dashes<br />
 RAT: In order for user to have ability to control character in game.<br />
 DEP: None.
+
+### <a name="requirements-Multiplayer"/>3.2 Multiplayer
+**ID:FR2**<br />
+TITLE: Multiplayer<br />
+DESC: Elementalists will be a local multiplayer game, where the two players share the same screen, with each player being able to see exactly what the other player is able to see. The players will be able to control their character through controllers connected to the system.  <br />
+RAT: In order for two people to play against each other.<br />
+DEP: FR1
+
+### <a name="requirements-Collectibles"/>3.3 Collectibles
+**ID:FR3**<br />
+TITLE: Collectibles<br />
+DESC: The collectibles will fall from the sky. The rate of collectibles falling will increase with time. The user may have as many Special Elements as their queue allows. There is no limit to the amount of Modifier Collectables the user may pick up, since the stats are applied immediately to the users stats. The types of collectibles are the following:
+* Modifier Collectables 
+* Special Collectable Spells<br />
+RAT: In order for players to have collectibles to use in game.<br />
+DEP: None.
+
+### <a name="requirements-stage-design"/>3.4 Stage Design
+**ID:FR4**<br />
+TITLE: Stage design<br />
+DESC: 
+* Dynamic / Shifts
+* Blocky
+* Low Poly
+* Destructible
+* Verticality<br />
+RAT: In order to have a map or stage for players to play on.<br />
+DEP: None.
+
 ### <a name="requirements-elemental-combination"/>3.5 Elemental Combination
 **ID:FR5**<br />
 TITLE: Elemental combination<br />
@@ -121,6 +125,7 @@ DESC:
 * Start with base 4<br />
 RAT: In order for players to be able to combine elements to cast spells.<br />
 DEP: None.
+
 ### <a name="requirements-spells"/>3.6 Spells
 **ID:FR6**<br />
 TITLE: Spells<br />
@@ -129,18 +134,19 @@ DESC: Spells are the main offensive method of winning the game. They are ranked 
 * Assumption: Every complexity 2 or higher spell, will be composed of 2 spells (each of which can be a combination of other spells, including other complexity 2 or higher spells) 
 * Assumption: 'Doubling' up on spells, will result in a modifier(ie. stat increase), not a new spell<br />
 RAT: In order for players to have different spells with different stats.<br />
-DEP: 3.5
+DEP: FR5
+
 ## Non-Functional Requirements
 * The game must run on a computer with at least 8 GB ram at 30 fps
 * A new player will be able to understand the controls within 5 minutes of gameplay
 * Game must run on Microsoft Windows and Mac OS X
+
 ## <a name="elemental-combinations"/>4. Elemental Combinations
 The spell system involves the combinations of up to three unique elements/spells and one optional collectible item. The three element(s) combination will combine two elements at a time, this will create a spell which will be available for one element combination.If the two elements are the same, a modifier will be applied to the current element and it will be available to be combined with other elements. This modifier bonus will stack up to three times, keep in mind that because elemental combination is sequential you can only apply modifiers to elements and not spells (you can however use a modified element in your spell). Examples have been provided below to demonstrate how two elements combine to make a spell and this spell can then be used with an element to create another spell. To avoid confusion, the term complexity has been introduced which describes how many elements are required to realize the spell. Since we are limiting the spell combination to three unique element/spell the example only goes up to complexity three. Diagrams of higher order combinations are provided only to demonstrate how quickly the spell counter increase. 
 ![Complexity 2](https://i.imgur.com/5N7dVv2.jpg)
 ![Complexity 3](https://i.imgur.com/HQi9xCM.jpg)
 ![Complexity 4](https://i.imgur.com/zfs45Nf.jpg)
 ![Complexity 5](https://i.imgur.com/YmRN9q5.jpg)
-
 
 ### <a name="elemental-combinations-complexity-2"/>4.1 Complexity 2
 
