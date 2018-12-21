@@ -9,15 +9,20 @@
 &nbsp;&nbsp; [2.3 Audio and Visuals](#description-AV)<br />
 &nbsp;&nbsp; [2.4 Multiplayer](#description-network)<br />
 [3. Requirements](#requirements)<br />
-&nbsp;&nbsp; [3.1 Player](#requirements-player)<br />
-&nbsp;&nbsp; [3.2 Multiplayer](#requirements-Multiplayer)<br />
-&nbsp;&nbsp; [3.3 Collection](#requirements-Collectibles)<br />
-&nbsp;&nbsp; [3.4 Stage Design](#requirements-stage-design)<br />
-&nbsp;&nbsp; [3.5 Elemental Combination](#requirements-elemental-combination)<br />
-&nbsp;&nbsp; [3.6 Spells](#requirements-spells)<br />
-&nbsp;&nbsp; [3.7 Main menu](#requirements-mainmenu)<br />
-&nbsp;&nbsp; [3.8 Options menu](#requirements-options)<br />
-&nbsp;&nbsp; [3.9 Pause menu](#requirements-pausemenu)<br />
+&nbsp;[3.1 Functional Requirements](#functionalrequirements)<br />
+&nbsp;&nbsp; [3.1.1 Player](#requirements-player)<br />
+&nbsp;&nbsp; [3.1.2 Multiplayer](#requirements-Multiplayer)<br />
+&nbsp;&nbsp; [3.1.3 Collection](#requirements-Collectibles)<br />
+&nbsp;&nbsp; [3.1.4 Stage Design](#requirements-stage-design)<br />
+&nbsp;&nbsp; [3.1.5 Elemental Combination](#requirements-elemental-combination)<br />
+&nbsp;&nbsp; [3.1.6 Spells](#requirements-spells)<br />
+&nbsp;&nbsp; [3.1.7 Main menu](#requirements-mainmenu)<br />
+&nbsp;&nbsp; [3.1.8 Options menu](#requirements-options)<br />
+&nbsp;&nbsp; [3.1.9 Pause menu](#requirements-pausemenu)<br />
+&nbsp;[3.2 Non-Functional Requirements](#nonfunctionalrequirements)<br />
+&nbsp;&nbsp; [3.2.1 Game Performance](#requirements-gameperformance)<br />
+&nbsp;&nbsp; [3.2.2 Controller Mastery](#requirements-controllermastery)<br />
+&nbsp;&nbsp; [3.2.3 Platform Compatibility](#requirements-platformcompatibility)<br />
 
 [4. Elemental Combinations](#elemental-combinations)<br />
 &nbsp;&nbsp; [4.1 Complexity 2](#elemental-combinations-complexity-2)<br />
@@ -73,7 +78,8 @@ Future implementations may allow for gameplay over a network. The server may be 
 
 ## <a name="requirements"/>3. Requirements
 
-### <a name="requirements-player"/>3.1 Player
+## <a name="functionalrequirements"/>3.1 Functional Requirements
+### <a name="requirements-player"/>3.1.1 Player
 **ID:FR1**<br />
 TITLE: Player<br />
 DESC:
@@ -91,14 +97,14 @@ DESC:
 RAT: In order for user to have ability to control character in game.<br />
 DEP: None.
 
-### <a name="requirements-Multiplayer"/>3.2 Multiplayer
+### <a name="requirements-Multiplayer"/>3.1.2 Multiplayer
 **ID:FR2**<br />
 TITLE: Multiplayer<br />
 DESC: Elementalists will be a local multiplayer game, where the two players share the same screen, with each player being able to see exactly what the other player is able to see. The players will be able to control their character through controllers connected to the system.  <br />
 RAT: In order for two people to play against each other.<br />
 DEP: FR1
 
-### <a name="requirements-Collectibles"/>3.3 Collectibles
+### <a name="requirements-Collectibles"/>3.1.3 Collectibles
 **ID:FR3**<br />
 TITLE: Collectibles<br />
 DESC: The collectibles will fall from the sky. The rate of collectibles falling will increase with time. The user may have as many Special Elements as their queue allows. There is no limit to the amount of Modifier Collectables the user may pick up, since the stats are applied immediately to the users stats. The types of collectibles are the following:
@@ -107,7 +113,7 @@ DESC: The collectibles will fall from the sky. The rate of collectibles falling 
 RAT: In order for players to have collectibles to use in game.<br />
 DEP: None.
 
-### <a name="requirements-stage-design"/>3.4 Stage Design
+### <a name="requirements-stage-design"/>3.1.4 Stage Design
 **ID:FR4**<br />
 TITLE: Stage design<br />
 DESC: 
@@ -119,7 +125,7 @@ DESC:
 RAT: In order to have a map or stage for players to play on.<br />
 DEP: None.
 
-### <a name="requirements-elemental-combination"/>3.5 Elemental Combination
+### <a name="requirements-elemental-combination"/>3.1.5 Elemental Combination
 **ID:FR5**<br />
 TITLE: Elemental combination<br />
 DESC:
@@ -130,7 +136,7 @@ DESC:
 RAT: In order for players to be able to combine elements to cast spells.<br />
 DEP: None.
 
-### <a name="requirements-spells"/>3.6 Spells
+### <a name="requirements-spells"/>3.1.6 Spells
 **ID:FR6**<br />
 TITLE: Spells<br />
 DESC: Spells are the main offensive method of winning the game. They are ranked in tiers (called complexity) which detail the number of elements required to make this spell possible. The spells are ‘scalable’ as tiers (complexity) stack up to three. There is a bonus complexity, which results from a complexity three spell combined with an in-game collectible. 
@@ -140,31 +146,46 @@ DESC: Spells are the main offensive method of winning the game. They are ranked 
 RAT: In order for players to have different spells with different stats.<br />
 DEP: FR5
 
-### <a name="requirements-mainmenu"/>3.7 Main Menu
+### <a name="requirements-mainmenu"/>3.1.7 Main Menu
 **ID:FR7**<br />
 TITLE: Main menu<br />
 DESC: Menu containing various buttons allowing players to start playing game, adjust settings, and quit the game.<br />
 RAT: In order for players to be able to have a central starting point from where to access all the game's core functions.<br />
 DEP: None.
 
-### <a name="requirements-options"/>3.8 Options Menu
+### <a name="requirements-options"/>3.1.8 Options Menu
 **ID:FR8**<br />
 TITLE: Options menu<br />
 DESC: Menu containing various settings for adjusting volume and graphics settings.<br />
 RAT: In order for players to be able to adjust how the game looks, performs, and sounds on their computers.<br />
 DEP: FR7
 
-### <a name="requirements-pausemenu"/>3.9 Pause Menu
+### <a name="requirements-pausemenu"/>3.1.9 Pause Menu
 **ID:FR9**<br />
 TITLE: Pause menu<br />
 DESC: Menu accessible during gameplay allowing various functions such as restarting level, adjusting settings, and going to main menu.<br />
 RAT: In order for players to be able to adjust settings mid-game, restart level, and go go to main menu.<br />
 DEP: FR7, FR8
 
-## Non-Functional Requirements
-* The game must run on a computer with at least 8 GB ram at 30 fps
-* A new player will be able to understand the controls within 5 minutes of gameplay
-* Game must run on Microsoft Windows and Mac OS X
+## <a name="nonfunctionalrequirements"/>3.2 Non-Functional Requirements
+### <a name="requirements-gameperformance"/>3.2.1 Game Performance
+**ID: NFR1**
+TITLE: Game Performance
+DESC: The game shall run on a computer with at least 8 GB ram at 30 fps.
+RAT: In order for the user to run the game smoothly. 
+DEP: None. 
+### <a name="requirements-controllermastery"/>3.2.2 Controller Mastery
+**ID: NFR2**
+TITLE: Controller Mastery
+DESC: A new player will be able to understand the controls within 5 minutes of gameplay.
+RAT: In order for the user to play the game without frustration. 
+DEP: None. 
+### <a name="requirements-platformcompatibility"/>3.2.3 Platform Compatibility
+**ID: NFR3**
+TITLE: Platform Compatibility
+DESC: Game shall run on Microsoft Windows and Mac OS X.
+RAT: In order for the game to run on two common platforms. 
+DEP: None.
 
 ## <a name="elemental-combinations"/>4. Elemental Combinations
 The spell system involves the combinations of up to three unique elements/spells and one optional collectible item. The three element(s) combination will combine two elements at a time, this will create a spell which will be available for one element combination.If the two elements are the same, a modifier will be applied to the current element and it will be available to be combined with other elements. This modifier bonus will stack up to three times, keep in mind that because elemental combination is sequential you can only apply modifiers to elements and not spells (you can however use a modified element in your spell). Examples have been provided below to demonstrate how two elements combine to make a spell and this spell can then be used with an element to create another spell. To avoid confusion, the term complexity has been introduced which describes how many elements are required to realize the spell. Since we are limiting the spell combination to three unique element/spell the example only goes up to complexity three. Diagrams of higher order combinations are provided only to demonstrate how quickly the spell counter increase. 
