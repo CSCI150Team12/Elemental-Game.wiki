@@ -10,7 +10,7 @@
 &nbsp;&nbsp; [2.4 Multiplayer](#description-network)<br />
 [3. Requirements](#requirements)<br />
 &nbsp;&nbsp; [3.1 Player](#requirements-player)<br />
-&nbsp;&nbsp; [3.2 Multiplayer](#requirements-Multiplayer<br />
+&nbsp;&nbsp; [3.2 Multiplayer](#requirements-Multiplayer)<br />
 &nbsp;&nbsp; [3.3 Collection](#requirements-Collectibles)<br />
 &nbsp;&nbsp; [3.4 Stage Design](#requirements-stage-design)<br />
 &nbsp;&nbsp; [3.5 Elemental Combination](#requirements-elemental-combination)<br />
